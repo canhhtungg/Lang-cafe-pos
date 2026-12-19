@@ -2,8 +2,6 @@
 
 Hệ thống quản lý bán hàng, pha chế và vận hành quán cafe được thiết kế theo phong cách **Minimalist tông nâu nhạt ấm áp**, ưu tiên sự trực quan cho người dùng không chuyên công nghệ (non-tech) và tách biệt chặt chẽ giao diện theo từng vai trò nhân sự.
 
-> **Lưu ý:** Toàn bộ dự án hệ thống cửa hàng điện thoại trước đó đã được lưu trữ nguyên vẹn tại `C:\Users\a\Desktop\project_hethongCHdienthoai`.
-
 ---
 
 ## 1. Tách biệt Giao diện & Phân quyền theo 3 Vai trò
