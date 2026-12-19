@@ -1,4 +1,4 @@
-# Mộc Miên Café — Hệ thống Quản lý Quán Cafe Tối Giản & Thân Thiện
+# Lặng. Café — Hệ thống Quản lý Quán Cafe Tối Giản & Thân Thiện
 
 Hệ thống quản lý bán hàng, pha chế và vận hành quán cafe được thiết kế theo phong cách **Minimalist tông nâu nhạt ấm áp**, ưu tiên sự trực quan cho người dùng không chuyên công nghệ (non-tech) và tách biệt chặt chẽ giao diện theo từng vai trò nhân sự.
 
